@@ -141,15 +141,6 @@ If `id_valid=0`, the control bundle and exception outputs are cleared.
 
 The loop from 0 to 53 inclusive tests 54 ID values.
 
-## Running the testbench
-
-Compile the testbench with `control.v` and `rv16_defs.vh`. Example using Icarus Verilog:
-
-```sh
-iverilog -g2001 -I rtl -o tb_control.out tb/tb_control.v rtl/control.v
-vvp tb_control.out
-gtkwave tb_control.vcd
-```
 
 ## Layout sign-off
 
@@ -164,12 +155,15 @@ The DRC report shows `COUNT: 0`. The LVS and antenna status screenshot shows bot
 
 ### GDS layout
 
-![Control layout in KLayout](images/control_layout.png)
+<img width="2880" height="1702" alt="image" src="https://github.com/user-attachments/assets/8ce0e35b-6ffc-4770-89ea-939db8378a23" />
+
+
 
 ### DRC report
 
-![DRC report showing zero violations](images/drc_report.png)
+<img width="1890" height="1174" alt="image" src="https://github.com/user-attachments/assets/7ef61cca-e913-4d4b-af73-0bcd7612528a" />
+
 
 ### LVS and antenna check
+<img width="2046" height="1368" alt="image" src="https://github.com/user-attachments/assets/e204b84f-8c83-4182-8250-1820a66d1fd1" />
 
-![LVS and antenna checks passed](images/layout_checks.png)
